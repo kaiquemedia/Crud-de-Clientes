@@ -1,0 +1,33 @@
+
+# Diretório da IDE IntelliJ
+.idea/
+*.iml
+
+# Diretórios de build
+/out/
+target/
+build/
+
+# Arquivos compilados
+*.class
+
+# Logs e arquivos temporários
+*.log
+*.tmp
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos grandes ou sensíveis
+*.jar
+*.war
+*.zip
+*.tar.gz
+
+# Configurações locais
+*.env
+*.local
+
+
+
